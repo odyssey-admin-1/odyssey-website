@@ -1,14 +1,15 @@
-import { useEffect } from "react";
+import usePageMeta from "../components/usePageMeta";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import PageTransition from "../components/PageTransition";
 import ScrollReveal from "../components/ScrollReveal";
-import ContactForm from "../components/ContectFrom";  
+import ContactForm from "../components/ContectFrom";
 import { COMPANY } from "../data/company";
 
 export default function Contact() {
-  useEffect(() => {
-    document.title = `Contact – ${COMPANY.name}`;
-  }, []);
+  usePageMeta(
+    "Contact Us | Odyssey AI Systems",
+    "Contact Odyssey AI Systems in Pune for website development, software projects and IT consulting."
+  );
 
   const info = [
     { icon: Mail, label: "Email", value: COMPANY.email },

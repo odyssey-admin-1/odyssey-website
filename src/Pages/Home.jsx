@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import usePageMeta from "../components/usePageMeta";
 import PageTransition from "../components/PageTransition";
 import Hero from "../sections/Hero";
 import Intro from "../sections/Intro";
@@ -7,12 +7,12 @@ import WhyChooseUs from "../sections/WhyChooseUs";
 import Process from "../sections/Process";
 import Technologies from "../sections/Technologies";
 import CTA from "../sections/CTA";
-import { COMPANY } from "../data/company";
 
 export default function Home() {
-  useEffect(() => {
-    document.title = `${COMPANY.name} – ${COMPANY.tagline}`;
-  }, []);
+  usePageMeta(
+    "Odyssey AI Systems | Web Development & IT Services in Pune",
+    "Odyssey AI Systems builds websites, web applications and enterprise software, and offers IT consulting, based in Pune, India."
+  );
 
   return (
     <PageTransition>

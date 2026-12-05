@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import usePageMeta from "../components/usePageMeta";
 import {
   Globe,
   LayoutDashboard,
@@ -8,13 +8,11 @@ import {
   GraduationCap,
   ArrowRight,
 } from "lucide-react";
-import { Link } from "react-router-dom";
 import PageTransition from "../components/PageTransition";
 import ScrollReveal from "../components/ScrollReveal";
 import Button from "../components/Button";
 import CTA from "../sections/CTA";
 import { SERVICES } from "../data/services";
-import { COMPANY } from "../data/company";
 
 const iconMap = {
   Globe,
@@ -26,9 +24,10 @@ const iconMap = {
 };
 
 export default function Services() {
-  useEffect(() => {
-    document.title = `Services – ${COMPANY.name}`;
-  }, []);
+  usePageMeta(
+    "Services | Odyssey AI Systems",
+    "Website development, web applications, enterprise solutions and technology consulting from Odyssey AI Systems."
+  );
 
   return (
     <PageTransition>

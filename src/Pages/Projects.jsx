@@ -1,14 +1,14 @@
-import { useEffect } from "react";
+import usePageMeta from "../components/usePageMeta";
 import PageTransition from "../components/PageTransition";
 import ScrollReveal from "../components/ScrollReveal";
 import ProjectCard from "../components/ProjectCard";
-import { COMPANY } from "../data/company";
 import { PROJECTS } from "../data/projects";
 
 export default function Projects() {
-  useEffect(() => {
-    document.title = `Projects – ${COMPANY.name}`;
-  }, []);
+  usePageMeta(
+    "Projects | Odyssey AI Systems",
+    "See the websites and applications Odyssey AI Systems has built for its clients."
+  );
 
   return (
     <PageTransition>

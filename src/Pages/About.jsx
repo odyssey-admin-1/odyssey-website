@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import usePageMeta from "../components/usePageMeta";
 import {
   Lightbulb,
   Shield,
@@ -41,11 +41,11 @@ const values = [
       "Our success is measured by the value we create for our clients.",
   },
 ];
-
 export default function About() {
-  useEffect(() => {
-    document.title = `About – ${COMPANY.name}`;
-  }, []);
+  usePageMeta(
+    "About Us | Odyssey AI Systems",
+    "Learn about Odyssey AI Systems, our team, and how we help businesses with software and IT services."
+  );
 
   return (
     <PageTransition>
